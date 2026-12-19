@@ -42,7 +42,7 @@ and strategic business decision-making.
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ## Featured Project
 
-### RetailSmart — End-to-End Retail Analytics
+### [RetailSmart — End-to-End Retail Analytics](https://github.com/NikiTajik/Retail-smart-analytics)
 
 An integrated retail data warehouse and analytics project
 covering:
